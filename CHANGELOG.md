@@ -7,6 +7,19 @@ und dieses Projekt folgt [Calendar Versioning](https://calver.org/) (YY.MM.DD.MI
 
 ## [Unreleased]
 
+### Added
+
+### Changed
+
+### Fixed
+
+### Deprecated
+
+### Removed
+
+### Security
+
+## [26.12.07.0] - 2026-12-07
 ### Changed
 - Updated Trivy scanner from v0.76.2 to v0.77.0 ([Changelog](https://github.com/aquasecurity/trivy/blob/main/CHANGELOG.md#0770-2026-12-01))
 
