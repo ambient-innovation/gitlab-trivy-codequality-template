@@ -1,6 +1,6 @@
 .trivy_scanning:
   image: 
-    name: ghcr.io/aquasecurity/trivy:0.76.2
+    name: ghcr.io/aquasecurity/trivy:0.77.0
     entrypoint: [""]
   tags:
     - small-runner
